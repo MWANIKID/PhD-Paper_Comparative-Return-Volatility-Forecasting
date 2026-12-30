@@ -1,2 +1,2 @@
 # PhD-Paper_Comparative-Return-Volatility-Forecasting
-COMPARATIVE RETURN VOLATILITY FORECASTING USING GARCH, DEEP LEARNING, AND HYBRID MODELS ACROSS NAIROBI SECURITIES EXCHANGE SECTORS: MODERATING ROLE OF VOLATILITY REGIMES
+Comparative Return Volatility Forecasting Using GARCH, Deep Learning, and Hybrid Models Across Nairobi Securities Exchange Sectors: Moderating Role of Volatility Regimes
